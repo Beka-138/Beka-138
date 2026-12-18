@@ -1,33 +1,34 @@
 <img src="./beka.webp" width="100%" alt="Beka · Android Developer">
 
 <p align="center">
-  <img height="21" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-19255D?style=for-the-badge&amp;logo=kotlin&amp;logoColor=BD99FF">
-  <img height="21" alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-19255D?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=86CAFF">
-  <img height="21" alt="Android TV" src="https://img.shields.io/badge/Android%20TV-19255D?style=for-the-badge&amp;logo=android&amp;logoColor=62EBAB">
+  <img height="19" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-19255D?style=flat-square&amp;logo=kotlin&amp;logoColor=BD99FF">
+  <img height="19" alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-19255D?style=flat-square&amp;logo=jetpackcompose&amp;logoColor=86CAFF">
+  <img height="19" alt="Android TV" src="https://img.shields.io/badge/Android%20TV-19255D?style=flat-square&amp;logo=android&amp;logoColor=62EBAB">
 </p>
 
-### Над чем работаю
+### Приложения в Google Play
 
-<a href="https://play.google.com/store/apps/details?id=com.kakadu.ai"><img align="left" src="./kakadu-ai.png" width="56" alt=""></a>
+<a href="https://play.google.com/store/apps/details?id=com.kakadu.ai"><img align="left" src="./kakadu-ai.png" width="56" alt="Kakadu AI"></a>
 
-**Kakadu AI** &nbsp;·&nbsp; [Google Play ↗](https://play.google.com/store/apps/details?id=com.kakadu.ai)  
-Разрабатываю чат с потоковыми ответами. Работаю над голосовыми сообщениями и просмотром вложений прямо в диалоге.
+**[Kakadu AI ↗](https://play.google.com/store/apps/details?id=com.kakadu.ai)**<br>
+Разрабатываю чат с потоковыми ответами, голосовыми сообщениями и просмотром вложений прямо в диалоге.
 
-<a href="https://play.google.com/store/apps/details?id=com.matrena.vpn"><img align="left" src="./kesha-vpn.png" width="56" alt=""></a>
+<a href="https://play.google.com/store/apps/details?id=com.matrena.vpn"><img align="left" src="./kesha-vpn.png" width="56" alt="Kesha VPN"></a>
 
-**Kesha VPN** (Kakadu VPN) &nbsp;·&nbsp; [Google Play ↗](https://play.google.com/store/apps/details?id=com.matrena.vpn)  
+**[Kesha VPN ↗](https://play.google.com/store/apps/details?id=com.matrena.vpn)** (Kakadu VPN)<br>
 На телефоне работаю над подключением и выбором сервера. На Android TV делаю вход по QR-коду и навигацию с пульта.
 
 ### Мой стек
 
 | Область | Технологии |
 | --- | --- |
-| Интерфейс | Jetpack Compose · Material 3 · Navigation 3 · Figma |
-| Архитектура | MVVM · The Elm Architecture · Hilt |
-| Асинхронность | Kotlin Coroutines · Flow · StateFlow |
-| Сеть | Retrofit · OkHttp · WebSocket · SSE |
-| Хранение данных | Room · DataStore |
-| Медиа | CameraX · Media3 · Coil |
-| Сборка и тесты | Gradle Kotlin DSL · JUnit · Compose UI Test |
+| Интерфейс | Jetpack Compose, Material 3, Navigation 3, Figma |
+| Архитектура | MVVM, The Elm Architecture (TEA), Hilt |
+| Kotlin | Coroutines, Flow, StateFlow |
+| Сеть | Retrofit, OkHttp, WebSocket, SSE |
+| Данные | Room, DataStore |
+| Медиа | CameraX, Media3, Coil |
+| Сборка | Gradle Kotlin DSL |
+| Тесты | JUnit, Compose UI Test |
 
-Ещё я пишу на **Swift**. В [WeatherForecastApp](https://github.com/Beka-138/WeatherForecastApp) можно посмотреть, как я собираю экран погоды на SwiftUI.
+Ещё один мой проект — [WeatherForecastApp](https://github.com/Beka-138/WeatherForecastApp), приложение погоды для iOS на **Swift** и **SwiftUI**.
